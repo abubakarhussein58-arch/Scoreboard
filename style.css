@@ -1,0 +1,15 @@
+body {
+    font-family: Arial;
+}
+
+button {
+    margin: 5px;
+}
+
+#gameButton {
+    display: none;
+}
+
+#saveButton {
+    display: none;
+}
