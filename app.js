@@ -71,11 +71,22 @@ function endGame() {
 }
 
 function saveScore() {
+    const playerScore = {
+        name: nameInput.value,
+        score: score
+    };
+
+    fetch("https://hooks.zapier.com/hooks/catch/8338993/ujs9jj9/", {
+        method: "POST",
+        mode: "no-cors",
+        body: JSON.stringify(playerScore)
+    });
+
     const listItem = document.createElement("li");
 
     listItem.innerText = nameInput.value + ": " + score + " points";
 
     scoreboardList.appendChild(listItem);
 
-    messageText.innerText = "Score saved successfully.";
+    messageText.innerText = "Score saved .";
 }
